@@ -1,0 +1,44 @@
+About EA - L1_.NET Core Angular_REG_MCQ Assessment(CCA)
+The L1 Dot NET Core Azure assesses skills in azure analysis service overview code, azure app service code, azure data factory overview concept and azure database services code and related domains. This evaluation ensures a comprehensive grasp of core principles, emphasising both conceptual knowledge and practical proficiency. Candidates demonstrate understanding through the topics and skills covered.
+
+Skills in this assessment
+.Net
+.NET Core
+Angular
+Angular (Web Framework)
+Angular Reactive Forms
+API Gateway
+Building codes and regulations
+C#
+CSS
+Data Annotations
+Data Driven Decision Making
+Dependency Analysis
+Entities and Data Types
+Exceptions and Logic Flows
+Git
+HTML
+Java
+Java Multithreading
+JavaScript
+Microservices
+Model Serialization
+MySQL
+Nunit
+OOPS Concepts
+Query Handling
+Relational Database Management Systems (RDBMS)
+RxJS
+Simple Data Format
+SQL
+Stored Procedure
+Stored procedures
+Swagger
+Typescript
+Unit Testing
+Web API
+Topics covered
+• for • foreach • Polymorphism • .NET Core Basics_ Concept • .NET Framework vs. .NET Core • Arithmetic Logical and Ternary Operators • Async Context Flow • Async/Await Error Handling • Auto Scaling: Overview of auto scaling and its benefits • Types of auto scaling in GCP
+
+Test summary
+No information to display

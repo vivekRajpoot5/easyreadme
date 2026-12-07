@@ -1,0 +1,57 @@
+About Agile Intermediate (55121123)
+The Agile Intermediate (55121123) assesses skills in engineering devops advanced, engineering devops concepts, engineering testing advanced automation and engineering testing tdd and related domains. This evaluation ensures a comprehensive grasp of core principles, emphasising both conceptual knowledge and practical proficiency. Candidates demonstrate understanding through the topics and skills covered.
+
+Skills in this assessment
+Accountability & Ownership
+Authorization Frameworks
+Automation
+Collaborative Skills
+Continuous Learning
+Customer Focus
+DevOps
+Metrics Management
+Testing Methodologies
+User Stories
+Topics covered
+• Engineering_Devops - advanced • Engineering_Devops - concepts • Engineering_Testing – Advanced Automation • Engineering_Testing – TDD • Frameworks_Kanban • Frameworks_Scaled Agile - Advanced • Frameworks_Scaled Agile - Concepts • Frameworks_Scrum • Mindset & Behaviours_Continuous Learning • Mindset & Behaviours_Customer Focus
+
+
+
+-------------------------
+About Technical Essentials (91872692)
+The Technical Essentials (91872692) assesses skills in coding easy, coding best practices and git skills and related domains. This evaluation ensures a comprehensive grasp of core principles, emphasising both conceptual knowledge and practical proficiency. Candidates demonstrate understanding through the topics and skills covered.
+
+Skills in this assessment
+Coding best practices
+Git
+Programming
+Topics covered
+• Abort a Rebase • Add • commit • Algorithms • Array Operations • Automatic Merges • Automatic token authentication • Backing Out Changes • Backtracking
+
+
+--------------------
+
+About Microsoft-.NET with Azure-A3:A5-Beginner (73867384)
+The Microsoft-.NET with Azure-A3:A5-Beginner (73867384) assesses skills in aspnet core mvc, aspnet core web api, azure fundamentals and c fundamentals and related domains. This evaluation ensures a comprehensive grasp of core principles, emphasising both conceptual knowledge and practical proficiency. Candidates demonstrate understanding through the topics and skills covered.
+
+Skills in this assessment
+ASP.NET
+ASP.NET MVC
+Azure
+C#
+Code Analysis
+CSS 3
+Debugging
+Entity Framework
+Generative AI
+GitHub
+HTML
+JavaScript
+Microsoft
+OOPS Concepts
+Prompt Engineering
+Task Management
+Unit Testing
+Version Control Systems
+Topics covered
+• jQuery Selectors • Microsoft SQL Server • ASP.NET Core MVC – Controllers • ASP.NET Core MVC – Introduction to MVC • ASP.NET Core MVC – Models • ASP.NET Core MVC – Views • ASP.NET Core MVC Action Methods • ASP.NET Core Web API • ASP.NET Core Web API – API Controllers • ASP.NET Core Web API – Creating a Simple Web API

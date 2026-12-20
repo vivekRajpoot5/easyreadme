@@ -1,0 +1,55 @@
+--------------L0-----------------------
+What AI is, AI vs Automation, Industry vs research view, Real‑world examples
+Narrow vs General AI, Rule‑based vs Data‑driven systems
+Predictive, Generative, Reasoning systems, use‑case fit
+Learning from data, patterns vs understanding
+Model build vs usage, offline vs runtime behavior
+Bad data, overfitting, real‑world shift, silent failures
+Representation learning, abstraction, black‑box nature
+Scale, data + compute, GenAI foundation
+Language as data, tokens, NLP purpose & limits
+Tokens, context window, variable outputs, temperature
+Attention, scalability, hallucinations
+Speed & creativity vs accuracy risks
+Overconfidence, validation need, Human in the loop (HITL)
+Clarity, verification, security, sensitive data
+Instructions vs intent, zero‑shot vs few‑shot, failures
+Models vs AI Agents vs Agentic AI
+Stateless vs stateful interactions
+GitHub Copilot, Amazon Q, Amazon CodeWhisperer, ChatGPT, Amazon Bedrock overview, AWS GenAI Essentials
+What NOT to share with AI tools — no secrets, credentials, PII, client data, proprietary code; enterprise policy awareness; approved vs unapproved tools; data residency & compliance basics Explain basics, prompt evaluation, safe usage review
+MCQ test, scenario-based assessment
+
+
+----------------------L1-----------------------
+  Tokenization, Fine-tuning vs. instruction tuning, What is Encoder, Decoder, Tokenization, Prompt length, Context size, Temperature, stopping criteria, max length, 
+System & developer messages, Context windows, Chunking strategies, Metadata & formatting for better recall
+ 
+Unstructured vs. structured data, Document chunking & embeddings, Governance, security & access control, Enterprise knowledge bases
+Structured outputs, schemas, validation, retries vs re-prompts
+ 
+Instructions vs intent, Constraints, Context shaping, examples, personas, Types of prompting (zero shot, few shot, chain of thought), • Prompt patterns (e.g., role prompting, input-output structuring)
+Prompt library usage, reusable workflows, team conventions
+ 
+Introduction to RAG, RAG Architecture Overview, Data Preparation, Embeddings, Vector Databases, Retrieval Techniques
+Agent frameworks, Tools, planning & memory, Multi-agent workflows, Safety & guardrails, Agent vs chatbot, goals, tools, state; why agents change design
+ 
+GitHub Copilot (chat, inline, workspace agents), AmazonQ, Amazon CodeWhisperer setup, Copilot vs CodeWhisperer comparison, IDE integration best practices
+Bedrock console, model selection (Claude, Titan, Llama), Bedrock Playground, Knowledge Bases, Guardrails; when to use Bedrock vs Copilot
+Data classification before prompting; never share secrets, API keys, PII, client IP, internal architecture; org-approved tool list; audit trails; content filters & guardrails configuration; compliance (SOC2, GDPR awareness)
+ 
+AI-aware requirements, ADR-style decisions, when not to use AI
+Code generation patterns, refactor prompts, API scaffolding prompts
+UI pitfalls, accessibility checks, state bugs, regression risk
+Test generation, edge cases
+Review checklists (code coverage, linting, SonarQube, SonarLint), readability, complexity, hallucinated APIs, licensing risk
+ 
+Prompt injection, data leakage, trust boundaries, secrets, STRIDE-lite
+Token cost drivers, caching, timeouts, fallbacks, rate limits
+Prompt library usage, reusable workflows, team conventions
+OpenAPI-first design, error model, backward compatibility, semantic versioning, deprecation plan
+ 
+1. Migration (Legacy → Modern) – Monolith to Microservices use cases 2. Cross-Platform Migration 3. Basics of RAG 4. Assessment mapped with CTO Team
+ 
+Practical demo + security scenario + structured output validation
+  
